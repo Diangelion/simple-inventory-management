@@ -1,0 +1,278 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nama_user": "Andi Pratama"
+    },
+    {
+      "id": 2,
+      "nama_user": "Siti Nurhaliza"
+    },
+    {
+      "id": 3,
+      "nama_user": "Budi Santoso"
+    },
+    {
+      "id": 4,
+      "nama_user": "Rina Oktaviani"
+    },
+    {
+      "id": 5,
+      "nama_user": "Joko Widodo"
+    },
+    {
+      "id": 6,
+      "nama_user": "Lisa Herlina"
+    },
+    {
+      "id": 7,
+      "nama_user": "Ahmad Fauzi"
+    },
+    {
+      "id": 8,
+      "nama_user": "Dewi Sartika"
+    },
+    {
+      "id": 9,
+      "nama_user": "Galih Permana"
+    },
+    {
+      "id": 10,
+      "nama_user": "Putri Ayu"
+    },
+    {
+      "id": 11,
+      "nama_user": "admin"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "nama_kategori": "Elektronik 123"
+    },
+    {
+      "id": 2,
+      "nama_kategori": "Pakaian"
+    },
+    {
+      "id": 3,
+      "nama_kategori": "Peralatan Rumah"
+    },
+    {
+      "id": 4,
+      "nama_kategori": "Mainan"
+    },
+    {
+      "id": 5,
+      "nama_kategori": "Olahraga"
+    },
+    {
+      "id": "nzldw3z",
+      "nama_kategori": "Satu"
+    },
+    {
+      "id": "0o3s443",
+      "nama_kategori": "23"
+    },
+    {
+      "id": "dghlkvu",
+      "nama_kategori": "Satu"
+    },
+    {
+      "id": "noycl9s",
+      "nama_kategori": "Sat"
+    },
+    {
+      "id": "me2e6r32",
+      "nama_kategori": "123"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": "4",
+      "nama_produk": "Smartphone X200",
+      "kode_produk": "EL-00303",
+      "foto_produk": "pme2f77h3_0.jpg,pme2f8kqd_0.jpg,pme2f8yse_0.jpg",
+      "tgl_register": "2025-08-01",
+      "jumlah_barang": 20
+    },
+    {
+      "id": 2,
+      "categoryId": "dghlkvu",
+      "nama_produk": "Lapt1123",
+      "kode_produk": "EL-002335",
+      "foto_produk": "pme2h07n6_0.jpg,pme2h0on0_0.jpg,pme2h0om3_1.jpg,pme2h0onz_2.jpg",
+      "tgl_register": "2025-08-02",
+      "jumlah_barang": 15
+    },
+    {
+      "id": 3,
+      "categoryId": 2,
+      "nama_produk": "Kaos Polos Hitam",
+      "kode_produk": "PK-001",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-03"
+    },
+    {
+      "id": 4,
+      "categoryId": 2,
+      "nama_produk": "Jaket Hoodie",
+      "kode_produk": "PK-002",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-04"
+    },
+    {
+      "id": 5,
+      "categoryId": 3,
+      "nama_produk": "Vacuum Cleaner Mini",
+      "kode_produk": "PR-001",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-05"
+    },
+    {
+      "id": 6,
+      "categoryId": 3,
+      "nama_produk": "Dispenser Air",
+      "kode_produk": "PR-002",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-05"
+    },
+    {
+      "id": 7,
+      "categoryId": 4,
+      "nama_produk": "Puzzle Anak 3D",
+      "kode_produk": "MN-001",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-06"
+    },
+    {
+      "id": 8,
+      "categoryId": 4,
+      "nama_produk": "Boneka Teddy",
+      "kode_produk": "MN-002",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-06"
+    },
+    {
+      "id": 9,
+      "categoryId": 5,
+      "nama_produk": "Sepatu Lari Pria",
+      "kode_produk": "OL-001",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-07"
+    },
+    {
+      "id": 10,
+      "categoryId": 5,
+      "nama_produk": "Raket Badminton",
+      "kode_produk": "OL-002",
+      "foto_produk": "pme1ms2td_1.jpg,pme1ms2u9_0.jpg,pme1ms2v9_2.jpg",
+      "tgl_register": "2025-08-07"
+    },
+    {
+      "nama_produk": "Duo Lingo123",
+      "kode_produk": "1234",
+      "categoryId": 1,
+      "foto_produk": "pme1sy7av_0.jpg,pme1sy7bf_1.jpg,pme1sy7c2_2.jpg",
+      "id": "me1syaik",
+      "tgl_register": "2025-08-07"
+    },
+    {
+      "nama_produk": "Asu Loe Semua",
+      "kode_produk": "EL-JANCOY",
+      "categoryId": 1,
+      "foto_produk": "pme1t7wex_0.jpg,pme1t7wfm_1.jpg,pme1t7wg7_2.jpg",
+      "id": "me1t86ve",
+      "tgl_register": "2025-08-07"
+    },
+    {
+      "nama_produk": "HEHE",
+      "kode_produk": "hehe123",
+      "categoryId": 4,
+      "foto_produk": "pme28yluq_0.jpg,pme28yltb_1.jpg,pme28ylvl_2.jpg,pme28ylu3_3.jpg",
+      "id": "me28ytaf",
+      "tgl_register": "2025-08-08"
+    }
+  ],
+  "stocks": [
+    {
+      "id": 1,
+      "productId": 1,
+      "jumlah_barang": 202,
+      "tgl_update": "2025-08-08"
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "jumlah_barang": 15,
+      "tgl_update": "2025-08-08"
+    },
+    {
+      "id": 3,
+      "productId": 3,
+      "jumlah_barang": 50,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 4,
+      "productId": 4,
+      "jumlah_barang": 35,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 5,
+      "productId": 5,
+      "jumlah_barang": 10,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 6,
+      "productId": 6,
+      "jumlah_barang": 18,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 7,
+      "productId": 7,
+      "jumlah_barang": 40,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 8,
+      "productId": 8,
+      "jumlah_barang": 22,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 9,
+      "productId": 9,
+      "jumlah_barang": 16,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": 10,
+      "productId": 10,
+      "jumlah_barang": 12,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": "me1syajw",
+      "productId": "me1syaik",
+      "jumlah_barang": 35,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": "me1t86wr",
+      "productId": "me1t86ve",
+      "jumlah_barang": 4,
+      "tgl_update": "2025-08-07"
+    },
+    {
+      "id": "me28yteg",
+      "productId": "me28ytaf",
+      "jumlah_barang": 22,
+      "tgl_update": "2025-08-08"
+    }
+  ]
+}

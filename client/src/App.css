@@ -1,0 +1,20 @@
+#root {
+  width: 100%;
+}
+
+.Home__Container a.active {
+  opacity: 0.75;
+}
+
+input::placeholder {
+  color: #8e8e8e;
+}
+input::-moz-placeholder {
+  color: #8e8e8e;
+}
+input:-ms-input-placeholder {
+  color: #8e8e8e;
+}
+input::-webkit-input-placeholder {
+  color: #8e8e8e;
+}
